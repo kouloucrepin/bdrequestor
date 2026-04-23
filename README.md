@@ -61,11 +61,3 @@ with open("db.sqlite3", "rb") as db_handle:
         timeout=300,
     )
 
-print(response.status_code)
-print(response.text)
-```
-
-https://huggingface.co/spaces/koulou/bddrequestor/tree/main
-
-https://koulou-bddrequestor.hf.space/docs#/
-"# bdrequestor" 
