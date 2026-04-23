@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+python-multipart
+openpyxl
+langgraph
+langchain-core
+langchain-anthropic
+typing-extensions
